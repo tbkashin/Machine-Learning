@@ -1,0 +1,11 @@
+,value
+"rows (airfoil, angle points)",33705
+polars (file names),2946
+unique geometries (rounded CST),1915
+geometries listed under two names,1013
+angles of attack (deg),"-4 to 8, 13 values"
+points per polar (median),12
+clean polars (%),55.0
+CL range,-0.757 to 1.907
+CD range,0.0014 to 0.0900
+duplicate-airfoil points compared,10733

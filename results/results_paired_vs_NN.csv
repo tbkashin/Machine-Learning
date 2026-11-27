@@ -1,0 +1,21 @@
+metric,compared_with,NN_minus_other,sd,NN_better_seeds,p_value
+CL_RMSE_clean,Ridge (linear),-0.0109,0.0028,5/5,0.0009
+CL_RMSE_clean,Ridge (cubic features),0.0028,0.0032,1/5,0.1206
+CL_RMSE_clean,Random Forest,-0.0153,0.0062,5/5,0.0052
+CL_RMSE_clean,Gradient Boosting,-0.0033,0.0036,4/5,0.113
+CL_RMSE_clean,PINN (λ=0.5),-0.0008,0.0008,5/5,0.0754
+logCD_RMSE_clean,Ridge (linear),-0.0206,0.0026,5/5,0.0001
+logCD_RMSE_clean,Ridge (cubic features),-0.0155,0.0113,5/5,0.0379
+logCD_RMSE_clean,Random Forest,-0.0049,0.0006,5/5,0.0001
+logCD_RMSE_clean,Gradient Boosting,-0.0026,0.0013,5/5,0.012
+logCD_RMSE_clean,PINN (λ=0.5),-0.0,0.0003,3/5,0.9314
+CL_RMSE_all,Ridge (linear),-0.0018,0.0028,3/5,0.2199
+CL_RMSE_all,Ridge (cubic features),0.0013,0.0031,1/5,0.3915
+CL_RMSE_all,Random Forest,-0.0065,0.0037,5/5,0.0167
+CL_RMSE_all,Gradient Boosting,-0.0003,0.0033,3/5,0.8312
+CL_RMSE_all,PINN (λ=0.5),-0.0005,0.0003,5/5,0.0169
+logCD_RMSE_all,Ridge (linear),-0.0065,0.0029,5/5,0.0073
+logCD_RMSE_all,Ridge (cubic features),-0.0077,0.0073,4/5,0.0769
+logCD_RMSE_all,Random Forest,0.0021,0.0012,0/5,0.0197
+logCD_RMSE_all,Gradient Boosting,0.0035,0.0012,0/5,0.0027
+logCD_RMSE_all,PINN (λ=0.5),-0.0002,0.0001,5/5,0.0261

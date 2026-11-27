@@ -1,0 +1,7 @@
+model,all,clean,typical CD error % (clean)
+ens_mlp+gbm,0.1617,0.0818,20.7158
+ens_mlp,0.1647,0.0822,20.8255
+shared_nn,0.1647,0.0826,20.9574
+drag_mlp,0.1648,0.0833,21.1501
+poly_head,0.1664,0.0845,21.487
+gbm,0.1607,0.0849,21.5948

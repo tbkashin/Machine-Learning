@@ -1,0 +1,17 @@
+setting,lam,metric,diff_mean,diff_std,physics_better,p_value
+extrap_a<=4,0.5,CL_RMSE_all,0.0085,0.0069,0/5,0.0503
+extrap_a<=4,0.5,logCD_RMSE_all,-0.0008,0.0021,4/5,0.4565
+extrap_a<=4,5.0,CL_RMSE_all,0.0279,0.0137,0/5,0.0104
+extrap_a<=4,5.0,logCD_RMSE_all,-0.0049,0.0048,4/5,0.0833
+low_10pct,0.5,CL_RMSE_all,0.0,0.0014,3/5,0.9819
+low_10pct,0.5,logCD_RMSE_all,0.0001,0.0006,1/5,0.7915
+low_10pct,5.0,CL_RMSE_all,0.0103,0.0072,0/5,0.0322
+low_10pct,5.0,logCD_RMSE_all,0.0014,0.0012,1/5,0.0528
+low_3pct,0.5,CL_RMSE_all,-0.0036,0.0086,3/5,0.3999
+low_3pct,0.5,logCD_RMSE_all,0.0,0.0033,3/5,0.9988
+low_3pct,5.0,CL_RMSE_all,0.0013,0.0198,2/5,0.889
+low_3pct,5.0,logCD_RMSE_all,0.0019,0.0026,1/5,0.1716
+main,0.5,CL_RMSE_all,0.0005,0.0003,0/5,0.0169
+main,0.5,logCD_RMSE_all,0.0002,0.0001,0/5,0.0261
+main,5.0,CL_RMSE_all,0.0019,0.0023,1/5,0.1496
+main,5.0,logCD_RMSE_all,0.0,0.0008,2/5,0.9057

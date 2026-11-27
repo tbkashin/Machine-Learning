@@ -1,0 +1,7 @@
+model,median_lift_slope_per_deg,pct_negative_slope_below_6deg,pct_flat_steps
+Ridge (linear),0.0952,0.0,0.0
+Ridge (cubic features),0.0988,0.0,0.0
+Random Forest,0.0,0.0207,89.9535
+Gradient Boosting,0.0,0.0,90.0
+Neural network,0.0977,0.0,0.0
+PINN (λ=0.5),0.0976,0.0,0.0

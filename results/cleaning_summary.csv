@@ -1,0 +1,9 @@
+variant,n_train,rmse_agree,rmse_clean,rmse_all,bias_agree
+E drop noisy + smooth,13578.2,0.0516,0.0845,0.1665,0.0077
+A drop noisy polars (current),13578.2,0.0519,0.0845,0.1662,0.0078
+F best twin + drop noisy,9995.4,0.0522,0.0844,0.1661,0.0098
+H twin median of clean,10474.2,0.0535,0.0846,0.1644,0.0135
+C drop bad points only,17598.0,0.0576,0.0852,0.1602,0.0189
+G best twin + smooth,15464.8,0.0773,0.0952,0.1573,0.0426
+B no filter,23583.4,0.0776,0.096,0.1534,0.0464
+"D smooth labels, all polars",23583.4,0.0833,0.0994,0.1541,0.0538

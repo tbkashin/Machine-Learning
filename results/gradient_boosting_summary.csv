@@ -1,0 +1,13 @@
+,Gradient Boosting
+CL_R2_clean,0.987 ± 0.0017
+CL_RMSE_clean,0.0474 ± 0.0031
+CL_MAE_clean,0.0298 ± 0.001
+logCD_R2_clean,0.5688 ± 0.0533
+logCD_RMSE_clean,0.0852 ± 0.0058
+logCD_MAE_clean,0.0479 ± 0.0035
+CD_pct_err_clean,21.6843 ± 1.6258
+CL_R2_all,0.9556 ± 0.0042
+CL_RMSE_all,0.0854 ± 0.0042
+logCD_R2_all,0.2004 ± 0.0376
+logCD_RMSE_all,0.1613 ± 0.0058
+CD_pct_err_all,44.9766 ± 1.9262

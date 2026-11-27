@@ -1,0 +1,4 @@
+BAD_FRAC,% polars flagged noisy
+0.15,57.2
+0.25,45.0
+0.35,37.7

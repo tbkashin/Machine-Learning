@@ -1,6 +1,7 @@
 # Physics-Informed Neural Network Surrogates for Airfoil Lift and Drag
 
-**[Your Name]** · MANE 4962, Engineering with Machine Learning · Fall 2026
+ MANE 4961 - Engineering with Machine Learning
+ Fall 2026
 
 ## Description and objective
 Each CFD simulation of an airfoil is expensive, which makes design searches over thousands of shapes slow. This
